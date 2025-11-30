@@ -1,0 +1,5 @@
+{
+  "name": "AI Model Comparator",
+  "description": "A unified interface to compare responses from Gemini, ChatGPT, and Grok side-by-side using their respective APIs.",
+  "requestFramePermissions": []
+}
